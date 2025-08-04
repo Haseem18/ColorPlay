@@ -34,14 +34,14 @@ const warnMessage = (msg) => {
 }
 
 const changeBackgroundColor = (color) => {
-    const backgroundColor = color.trim();
+    const backgroundColor = color;
 
     if (!backgroundColor) {
         warnMessage("Plz enter a color to change");
         return;
     } 
 
-    if (backgroundColor === "") {
+    if (backgroundColor.trim() === "") {
         warnMessage("Do not enter empty spaces");
         return;
     }
@@ -73,5 +73,6 @@ const onSubmit = (event) => {
 
     form.reset();
 }
+
 
 form.addEventListener("submit", onSubmit);
